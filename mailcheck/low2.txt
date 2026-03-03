@@ -1,0 +1,5 @@
+From: "Kütüphane" <info@university.example>
+Subject: Çalışma saatleri
+
+Merhaba,
+Bu hafta çalışma saatlerimiz 09:00-18:00 arasıdır.

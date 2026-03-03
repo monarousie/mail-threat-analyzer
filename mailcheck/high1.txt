@@ -1,0 +1,8 @@
+From: "Güvenlik" <security@secure-login-alert.example>
+Subject: ACIL - Hesabınız askıya alınacak
+
+ACIL: Hesabınız askıya alınacak. Hemen doğrulayın.
+Şimdi tıklayın:
+https://secure-login-alert.example/verify-now
+
+Not: Şifrenizi güncellemeniz gerekebilir.

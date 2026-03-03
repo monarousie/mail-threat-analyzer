@@ -1,0 +1,6 @@
+From: "Fatura Bildirimi" <billing@invoice-center.example>
+Subject: Ödeme hatırlatması
+
+Merhaba,
+Ödeme durumunuzu kontrol etmek için giriş yapın:
+https://invoice-center.example/login

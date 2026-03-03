@@ -1,0 +1,6 @@
+From: "Destek Ekibi" <support@helpdesk.example>
+Subject: Hesap doğrulama
+
+Merhaba,
+Hesabınızı doğrulamak için aşağıdaki bağlantıyı inceleyin:
+https://helpdesk.example/account/verify
